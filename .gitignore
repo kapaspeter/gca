@@ -1,0 +1,57 @@
+# ===== Go =====
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Go coverage tool output
+*.out
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Vendor directory (uncomment if you vendor dependencies)
+# vendor/
+
+# ===== Build output =====
+bin/
+dist/
+build/
+
+# ===== IDEs & Editors =====
+# VS Code
+.vscode/
+
+# GoLand / IntelliJ
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+
+# ===== macOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS Finder thumbnails
+._*
+
+# ===== Logs =====
+*.log
+
+# ===== Environment files =====
+.env
+.env.local
+.env.*.local
+
+
+# ===== Docker folders  =====
+mongo_data
